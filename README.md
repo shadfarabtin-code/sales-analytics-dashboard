@@ -1,13 +1,14 @@
 # Sales Pipeline Analytics Dashboard
 
-An interactive dashboard that turns a sales-deal CSV into the metrics a rep or
-sales manager actually cares about: **win rate, average deal size, sales-cycle
-length, a conversion funnel, segment performance, and a stage-weighted revenue
-forecast.**
+This is the analytics layer I built on top of my [Mini-CRM](../mini-crm). It takes
+a CSV of deals and turns it into the numbers a rep or sales manager actually cares
+about: **win rate, average deal size, how long deals take to close, the conversion
+funnel, performance by segment, and a stage-weighted forecast.**
 
-It reads the same CSV schema that the companion
-[Mini-CRM](../mini-crm) project exports, so you can analyse the exact pipeline
-you manage in the CRM — or use the bundled sample data.
+I didn't want to stop at "I can make a chart." I wanted to compute the metrics a
+sales team actually runs on — and back them up with tests so I know they're right.
+It reads the exact CSV my CRM exports, so I can analyse a real pipeline end to end,
+or just use the bundled sample data.
 
 ## Stack
 
